@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AXIOM - Robotics OS</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Supabase Client -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <meta name="google-site-verification" content="KzG93eKP6VS9CVGQ_aYos0DO-mKz-5x96khisjRAofI" />
+</head>
+<body>
+    <!-- Navbar -->
+    <header>
+        <div class="logo">
+            <a href="#">
+                <img src="assets/axiom.png" alt="AXIOM Logo">
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section with Video Background -->
+    <section class="hero">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="assets/futuristic-3d-animation.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h3>ONE OS. EVERY ROBOT.</h3>
+            <h1><em>Infinite Possibilities.</em></h1>
+            <div class="buttons">
+                <a href="#about" class="btn black">Explore AXIOM</a>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSeWrd7j3HdEGeNgdCEKcWZTXigwxpxo22M9B3QWz_MY_CR5Dg/viewform" target="_blank" class="btn blue">Sign Up Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-container">
+            <h2>About <span class="highlight">AXIOM</span></h2>
+            <div class="underline"></div>
+            
+            <div class="about-grid">
+                <div class="about-content">
+                    <ul class="features-list">
+                        <li>
+                            <span class="bullet"></span>
+                            <p>Building a universal operating system for robotics.</p>
+                        </li>
+                        <li>
+                            <span class="bullet"></span>
+                            <p>Modular and open architecture for easy developer integration.</p>
+                        </li>
+                        <li>
+                            <span class="bullet"></span>
+                            <p>Powered by AI for intelligent automation and efficiency.</p>
+                        </li>
+                        <li>
+                            <span class="bullet"></span>
+                            <p>Designed to unleash the full potential of robotics in every industry.</p>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="about-image">
+                    <img src="assets/universal.png" alt="AXIOM Platform">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="features-container">
+            <h2>Powerful Beyond Limits</h2>
+            <p class="subtitle">Everything you need to revolutionize robotics in one unified platform</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="3" y="3" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2"/>
+                            <rect x="14" y="3" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2"/>
+                            <rect x="3" y="14" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2"/>
+                            <rect x="14" y="14" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3><span class="highlight">Plug & Play</span> Universal Robots</h3>
+                    <p>Connect any robot brand instantly. No complex setup, no compatibility issues.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 15C21 15.5304 20.7893 16.0391 20.4142 16.4142C20.0391 16.7893 19.5304 17 19 17H7L3 21V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H19C19.5304 3 20.0391 3.21071 20.4142 3.58579C20.7893 3.96086 21 4.46957 21 5V15Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3><span class="highlight">AI Native</span> + NLP</h3>
+                    <p>Talk to robots naturally. Advanced conversational AI built into the core.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 1V3M12 21V23M4.22 4.22L5.64 5.64M18.36 18.36L19.78 19.78M1 12H3M21 12H23M4.22 19.78L5.64 18.36M18.36 5.64L19.78 4.22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3><span class="highlight">Open</span> & Modular</h3>
+                    <p>App Store for developers. Build custom modules and share with the community.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M17 21V19C17 17.9391 16.5786 16.9217 15.8284 16.1716C15.0783 15.4214 14.0609 15 13 15H5C3.93913 15 2.92172 15.4214 2.17157 16.1716C1.42143 16.9217 1 17.9391 1 19V21M23 21V19C22.9993 18.1137 22.7044 17.2528 22.1614 16.5523C21.6184 15.8519 20.8581 15.3516 20 15.13M16 3.13C16.8604 3.3503 17.623 3.8507 18.1676 4.55231C18.7122 5.25392 19.0078 6.11683 19.0078 7.005C19.0078 7.89317 18.7122 8.75608 18.1676 9.45769C17.623 10.1593 16.8604 10.6597 16 10.88M13 7C13 9.20914 11.2091 11 9 11C6.79086 11 5 9.20914 5 7C5 4.79086 6.79086 3 9 3C11.2091 3 13 4.79086 13 7Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3><span class="highlight">Seamless</span> for Researchers</h3>
+                    <p>Perfect for research labs and collaborative robots with intuitive interfaces.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M14 2H6C5.46957 2 4.96086 2.21071 4.58579 2.58579C4.21071 2.96086 4 3.46957 4 4V20C4 20.5304 4.21071 21.0391 4.58579 21.4142C4.96086 21.7893 5.46957 22 6 22H18C18.5304 22 19.0391 21.7893 19.4142 21.4142C19.7893 21.0391 20 20.5304 20 20V8L14 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M14 2V8H20M16 13H8M16 17H8M10 9H8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3><span class="highlight">Scalable</span> Across Industries</h3>
+                    <p>From industries to consumer robotics, AXIOM adapts to any industry requirement.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="works-container">
+            <h2>How It <span class="highlight">Works</span></h2>
+            <p class="subtitle">Get from zero to robot control in three simple steps</p>
+            
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 16V7C20 6.46957 19.7893 5.96086 19.4142 5.58579C19.0391 5.21071 18.5304 5 18 5H6C5.46957 5 4.96086 5.21071 4.58579 5.58579C4.21071 5.96086 4 6.46957 4 7V16M20 16H4M20 16L22 21H2L4 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="7" cy="10" r="1" fill="currentColor"/>
+                            <circle cx="17" cy="10" r="1" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Connect</h3>
+                    <h4>Any robot — auto-detected instantly</h4>
+                    <p>Simply plug in your robot and AXIOM automatically detects and configures the connection.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 15C21 15.5304 20.7893 16.0391 20.4142 16.4142C20.0391 16.7893 19.5304 17 19 17H7L3 21V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H19C19.5304 3 20.0391 3.21071 20.4142 3.58579C20.7893 3.96086 21 4.46957 21 5V15Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Control</h3>
+                    <h4>With voice or text — natural language interface</h4>
+                    <p>Use natural language commands or write text to control your robots intuitively.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Deploy</h3>
+                    <h4>Anywhere — cloud & on-device</h4>
+                    <p>Scale from prototype to production with seamless cloud and edge deployment options.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="experience-container">
+            <h2>Experience <span class="highlight">AXIOM</span></h2>
+            <div class="underline"></div>
+            <p class="subtitle">From Research Labs to Industries — AXIOM powers them all with seamless integration and unparalleled flexibility.</p>
+            
+            <div class="demo-box">
+                <div class="demo-icon">
+                    <svg width="80" height="80" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                        <circle cx="12" cy="12" r="3" fill="currentColor"/>
+                    </svg>
+                </div>
+                <h3>Interactive Demo Coming Soon</h3>
+                <p>Experience the future of robotics operating systems</p>
+            </div>
+        </div>
+    </section>
+
+
+
+<!-- Downloads Section -->
+<section class="downloads" id="downloads">
+    <div class="downloads-container">
+        <h2>Download <span class="highlight">AXIOM OS</span></h2>
+        <div class="underline"></div>
+        <p class="subtitle">Pre-configured Ubuntu 22.04 with ROS2 Humble and AXIOM stack ready to deploy</p>
+        
+        <!-- Main Download Card -->
+        <div class="download-card">
+            <div class="download-icon">
+                <svg width="60" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M12 7V13M8 10L12 14L16 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+            
+            <span class="version-tag">v1.0.0 • Latest Stable</span>
+            <h3>AXIOM OS Virtual Machine</h3>
+            
+            <!-- Quick Info -->
+            <div class="download-info">
+                <span>32 GB OVA</span>
+                <span>•</span>
+                <span>Ubuntu 22.04</span>
+                <span>•</span>
+                <span>ROS2 Humble</span>
+            </div>
+            
+            <!-- Download Button -->
+            <a href="YOUR_DOWNLOAD_LINK_HERE" target="_blank" class="btn blue">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M21 15V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V15M7 10L12 15M12 15L17 10M12 15V3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Download Now
+            </a>
+            
+            <p class="download-note">Works with VirtualBox & VMware • Free & Open Source</p>
+        </div>
+        
+        <!-- Installation Steps -->
+        <div class="install-steps">
+            <div class="install-step">
+                <div class="step-number">1</div>
+                <p>Extract ZIP & import .ova to VirtualBox</p>
+            </div>
+            <div class="install-step">
+                <div class="step-number">2</div>
+                <p>Allocate 8GB+ RAM and start VM</p>
+            </div>
+            <div class="install-step">
+                <div class="step-number">3</div>
+                <p>Login and start building with AXIOM</p>
+            </div>
+        </div>
+        
+        <!-- Simple Requirements -->
+        <p class="requirements-text">
+            <strong>Requirements:</strong> 8GB RAM minimum (16GB recommended) • 50GB disk space • VT-x/AMD-V enabled
+        </p>
+    </div>
+</section>
+
+
+    <!-- CTA Section -->
+    <section class="cta" id="cta">
+        <div class="cta-container">
+            <h2>Be <span class="highlight">Part</span> of the Future</h2>
+            <p class="cta-subtitle">Join us in revolutionizing robotics with a universal operating system<br>that connects every robot, everywhere.</p>
+            
+            <div class="cta-buttons">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSeWrd7j3HdEGeNgdCEKcWZTXigwxpxo22M9B3QWz_MY_CR5Dg/viewform" target="_blank" class="btn-cta black">Request Partnership</a>
+                <button id="googleSignInBtn" class="btn-cta blue">Join Mailing List</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <h2>Contact <span class="highlight">Us</span></h2>
+            <div class="underline"></div>
+            <p class="contact-subtitle">Ready to transform robotics? Let's connect.</p>
+            
+            <div class="contact-grid">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        <textarea id="message" name="message" placeholder="Your Message" rows="6" required></textarea>
+                        <button type="submit" class="btn-submit" id="submitBtn">Send Message</button>
+                        <p id="formStatus" style="margin-top: 15px; text-align: center; font-size: 14px;"></p>
+                    </form>
+                </div>
+                
+                <div class="contact-info">
+                    <div class="info-section">
+                        <h3>Get in Touch</h3>
+                        <p><strong>Email:</strong> infoaxiom.ai@gmail.com</p>
+                    </div>
+                    
+                    <div class="info-section">
+                        <h3>Follow Us</h3>
+                        <div class="social-links">
+                            <a href="https://www.linkedin.com/company/axiom-os/" target="_blank" class="social-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M16 8C17.5913 8 19.1174 8.63214 20.2426 9.75736C21.3679 10.8826 22 12.4087 22 14V21H18V14C18 13.4696 17.7893 12.9609 17.4142 12.5858C17.0391 12.2107 16.5304 12 16 12C15.4696 12 14.9609 12.2107 14.5858 12.5858C14.2107 12.9609 14 13.4696 14 14V21H10V14C10 12.4087 10.6321 10.8826 11.7574 9.75736C12.8826 8.63214 14.4087 8 16 8Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M6 9H2V21H6V9Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M4 6C5.10457 6 6 5.10457 6 4C6 2.89543 5.10457 2 4 2C2.89543 2 2 2.89543 2 4C2 5.10457 2.89543 6 4 6Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                            <a href="https://github.com/Axiom-Robotics" target="_blank" class="social-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9 19C4 20.5 4 16.5 2 16M16 22V18.13C16.0375 17.6532 15.9731 17.1738 15.811 16.7238C15.6489 16.2738 15.3929 15.8634 15.06 15.52C18.2 15.17 21.5 13.98 21.5 8.52C21.4997 7.12383 20.9627 5.7812 20 4.77C20.4559 3.54851 20.4236 2.19835 19.91 1C19.91 1 18.73 0.650001 16 2.48C13.708 1.85882 11.292 1.85882 9 2.48C6.27 0.650001 5.09 1 5.09 1C4.57638 2.19835 4.54414 3.54851 5 4.77C4.03013 5.7887 3.49252 7.14346 3.5 8.55C3.5 13.97 6.8 15.16 9.94 15.55C9.611 15.89 9.35726 16.2954 9.19531 16.7399C9.03335 17.1844 8.96681 17.6581 9 18.13V22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="assets/axiom.png" alt="AXIOM Logo">
+                <p>One OS. Every Robot. Infinite Possibilities.</p>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2025 AXIOM Robotics. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+<script src="script.js"></script>
+<script src="contact-form.js"></script>
+
+<!-- Google OAuth Sign-In -->
+<script>
+    // Your credentials
+    const CLIENT_ID = '75728843788-b4acq5obq8dnlp7olv268d4ank08fij5.apps.googleusercontent.com';
+    const REDIRECT_URI = 'https://axiomrobotics.netlify.app/';
+    const SCOPES = 'https://www.googleapis.com/auth/userinfo.email https://www.googleapis.com/auth/userinfo.profile';
+
+    // Trigger Google Sign-In when button is clicked
+    document.addEventListener('DOMContentLoaded', function() {
+        const signInBtn = document.getElementById('googleSignInBtn');
+        if (signInBtn) {
+            signInBtn.addEventListener('click', function() {
+                initiateGoogleSignIn();
+            });
+        }
+        
+        // Check if we're coming back from Google with auth code
+        handleAuthCallback();
+    });
+
+    function initiateGoogleSignIn() {
+        // Create the OAuth URL
+        const authUrl = 'https://accounts.google.com/o/oauth2/v2/auth?' + new URLSearchParams({
+            client_id: CLIENT_ID,
+            redirect_uri: REDIRECT_URI,
+            response_type: 'token',
+            scope: SCOPES,
+            include_granted_scopes: 'true',
+            state: 'axiom_mailing_list'
+        });
+
+        // Open in SAME window (will redirect to Google, then back)
+        window.location.href = authUrl;
+    }
+
+    function handleAuthCallback() {
+        // Check if we have an access token in the URL hash
+        const hash = window.location.hash;
+        
+        if (hash && hash.includes('access_token')) {
+            const params = new URLSearchParams(hash.substring(1));
+            const accessToken = params.get('access_token');
+            const state = params.get('state');
+            
+            if (accessToken && state === 'axiom_mailing_list') {
+                // Fetch user info from Google
+                fetchGoogleUserInfo(accessToken);
+                
+                // Clean up URL
+                window.history.replaceState({}, document.title, window.location.pathname);
+            }
+        }
+    }
+
+    function fetchGoogleUserInfo(accessToken) {
+        fetch('https://www.googleapis.com/oauth2/v2/userinfo', {
+            headers: {
+                'Authorization': 'Bearer ' + accessToken
+            }
+        })
+        .then(response => response.json())
+        .then(userInfo => {
+            console.log('✅ User Info:', userInfo);
+            
+            // Show success message
+            showSuccessMessage(userInfo);
+            
+            // Save to mailing list
+            saveToMailingList(userInfo);
+        })
+        .catch(error => {
+            console.error('❌ Error:', error);
+            alert('There was an error signing in. Please try again.');
+        });
+    }
+
+    function showSuccessMessage(userInfo) {
+        alert('🎉 Welcome to AXIOM, ' + userInfo.name + '!\n\n' +
+              '✅ Your email (' + userInfo.email + ') has been successfully added to our mailing list.\n\n' +
+              'Thank you for joining us on the journey to revolutionize robotics!');
+    }
+
+    function saveToMailingList(userInfo) {
+        console.log('💾 Saving to mailing list:');
+        console.log('Name:', userInfo.name);
+        console.log('Email:', userInfo.email);
+        console.log('Picture:', userInfo.picture);
+        console.log('Google ID:', userInfo.id);
+        
+        // TODO: Send to your backend/database
+        // Example: Send to Google Sheets, Supabase, or your API
+        
+        // For now, store in localStorage as backup
+        const mailingList = JSON.parse(localStorage.getItem('axiom_mailing_list') || '[]');
+        mailingList.push({
+            name: userInfo.name,
+            email: userInfo.email,
+            picture: userInfo.picture,
+            google_id: userInfo.id,
+            timestamp: new Date().toISOString()
+        });
+        localStorage.setItem('axiom_mailing_list', JSON.stringify(mailingList));
+        
+        console.log('✅ Saved to localStorage. Total subscribers:', mailingList.length);
+    }
+</script>
+</body>
+</html>
+

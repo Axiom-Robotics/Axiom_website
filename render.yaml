@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: axiom-website
+    env: static
+    buildCommand: ""
+    staticPublishPath: ./
